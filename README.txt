@@ -35,7 +35,11 @@ models : Contient les modèles obtenus grâce aux notebooks
 
 data : contient le csv 
 
-chanel_image : Contient l'ensemble des images du dataset
+chanel_image.zip : 
+=====================
+! A décompresser ! 
+=====================
+Contient l'ensemble des images du dataset
 
 embedding : embeddings extrait
 
