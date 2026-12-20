@@ -1,8 +1,0 @@
-streamlit
-tensorflow
-gensim
-scikit-learn
-pandas
-numpy
-pillow
-matplotlib
