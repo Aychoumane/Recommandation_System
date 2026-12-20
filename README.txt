@@ -30,7 +30,7 @@ text_processing.py : Charge le modèle Word2Vec, prépare les textes et transfor
 recommandation.py : Contient les fonctions de recommandation : recherche par texte, recherche par image et recherche combinée. Calcule les similarités et classe les produits selon leur pertinence.
 
 
--------------- Dossier -------------------
+-------------- Dossier partie 4 -------------------
 models : Contient les modèles obtenus grâce aux notebooks
 
 data : contient le csv 
@@ -40,14 +40,20 @@ chanel_image.zip :
 ! A décompresser ! 
 =====================
 Contient l'ensemble des images du dataset
+Si le dossier n'est pas décompressé, les images seront téléchargés à nouveau.
 
 embedding : embeddings extrait
+
+text_and_image_test : Etant donné que le dataset est allemand, les recherches doivent être effectuées en allemand
+                      Un fichier txt < echantillon_test.txt> contient une dizaine de recherche pré-defini. 
+                      Des images ont été ajouté pour tester la recherche par image. 
 
 -------- autre -------- 
 
 Requirements.txt : dépendances nécessaires à l'execution du projet lors que l'environnement virtuel est installé 
 
 ----------Execution ---------------
+( Au sein du dossier partie 4) 
 
 Créer un environnement virtuel : 
 python -m venv venv
